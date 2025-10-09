@@ -4,16 +4,20 @@ import { useContext } from "react"
 import { Helper } from "./store/context"
 import Login from "./components/login";
 import Header from "./components/header";
+import Exercise from "./components/exercises";
+
 function Inner(){
-  const {pop}=useContext(Helper);
-  return <div>
+  const {pop,theme,settheme}=useContext(Helper);
+  
+  return <div className={`${theme===true?"bg-gray-800 text-white transition ease-in-out duration-500 ":"transition ease-in-out duration-500"}`} >
       <Navbar/>
       {pop&&<Login/>}
       <Header/>
+      <Exercise/>
   </div>
 }
 function App() {
-  return <div>
+  return <div >
     <Provides>
       <Inner/>
     
