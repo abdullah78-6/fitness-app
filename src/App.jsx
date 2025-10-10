@@ -5,6 +5,7 @@ import { Helper } from "./store/context"
 import Login from "./components/login";
 import Header from "./components/header";
 import Exercise from "./components/exercises";
+import Footer from "./components/footer";
 
 function Inner(){
   const {pop,theme,settheme}=useContext(Helper);
@@ -14,6 +15,7 @@ function Inner(){
       {pop&&<Login/>}
       <Header/>
       <Exercise/>
+      <Footer/>
   </div>
 }
 function App() {
