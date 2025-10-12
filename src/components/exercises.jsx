@@ -1,11 +1,13 @@
 import { useContext } from "react";
 import { Helper } from "../store/context";
 import Load from "./loading.jsx";
+import {Link} from "react-router-dom";
 
 function Exercise() {
-  const { data, theme, loading, imagemap, err } = useContext(Helper);
+  const { data, theme, loading, imagemap, err,setexercise } = useContext(Helper);
 
   return (
+    
     <div className="mt-10">
       <h1 className="text-4xl text-center text-orange-600  tracking-wide">
         OUR EXERCISE PLAN
@@ -66,17 +68,19 @@ function Exercise() {
               </p>
             </div>
 
-            {/* Button */}
+            
             <div className="p-5 pt-0">
-              <button className="text-lg capitalize bg-orange-600 hover:bg-orange-700 transition-all duration-200 px-4 py-2 rounded-xl text-white font-semibold w-full">
+              <Link  to="/suggestion" className="text-lg capitalize bg-orange-600 hover:bg-orange-700 transition-all duration-200 px-4 py-2 rounded-xl text-white font-semibold w-full" onClick={()=>setexercise(item.name)} >
                 view details
-              </button>
+              </Link>
             </div>
           </div>
         ))}
       </div>
     </div>
+    
   );
+  
 }
 
 export default Exercise;

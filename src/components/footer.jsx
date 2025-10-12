@@ -25,9 +25,9 @@ function Footer(){
             
         </div>
         <div className="w-80 flex-1 min-w-[280px] max-w-md">
-            <h1 className="text-orange-600 text-2xl">APPLY DISCOUNT COUPEN TO GET SPECIAL OFFER IN OUR EXERCISE PLAN </h1>
+            <h1 className="text-orange-600 text-2xl">SUBMIT YOUR REVIEWS FOR OUR EXERCISES  </h1>
             <div className="flex gap-3 mt-3">
-            <input className="border-2 text-white border-orange-600 rounded-4xl p-3" type="text"placeholder="ENTER-COUPEN-CODE"/>
+            <input className="border-2 text-white border-orange-600 rounded-4xl p-3" type="text"placeholder="ENTER-REVIEWS"/>
             <button className="bg-orange-600 rounded-4xl p-3">SUBMIT</button>
             </div>
         </div>

@@ -4,8 +4,8 @@ import { FaMoon } from "react-icons/fa";
 import { BsFillSunFill } from "react-icons/bs";
 function Navbar(){
     const {setnav,nav,setpop,theme,settheme}=useContext(Helper);
-    return <div className="flex items-center justify-between  px-8 py-4 flex-row shadow-lg bg-white text-lg top-0 z-50 text-gray-700 uppercase">
-        <h1 className="mb-3 text-4xl text-orange-600 cursor-pointer">FITNESS<span className="text-gray-800 ">-APP</span></h1>
+    return <div className={`flex items-center justify-between  px-8 py-4 flex-row shadow-lg ${theme?"bg-gray-900 text-white":"bg-white"}  text-lg top-0 z-50 text-gray-700 uppercase`}>
+        <h1 className="mb-3 text-4xl text-orange-600 cursor-pointer">FITNESS<span className={`${theme?"text-white":"text-gray-800 "}`}>-APP</span></h1>
         <ul className="flex  justify-center items-center gap-6 cursor-pointer flex-wrap text-2xl">
             <li onClick={()=>setnav("HOME")} className={`${nav==="HOME"?" border-b-4 rounded border-b-orange-600 ":""}`}>HOME</li>
             <li onClick={()=>setnav("MOBILE-APP")} className={`${nav==="MOBILE-APP"?" border-b-4 rounded border-b-orange-600":""}`}>MOBILE-APP</li>
