@@ -13,7 +13,7 @@ function Suggestion(){
         <img src={imagemap[exercise]} alt={exercise}/>
         <h1 className={`text-3xl capitalize ${theme?"text-white":"text-gray-800"}`}>{exercise}</h1>
         <p className={`capitalize text-3xl ${theme?"text-white":"text-gray-800"} `}>{description[exercise]}</p>
-        <Link target="_blank"  className={` bg-orange-600  p-4 rounded-4xl capitalize text-2xl ${theme?"text-white":"text-white"} `} to={videolinks[exercise]}>CLICK HERE TO WATCH TUTORIAL </Link>
+        <Link target="_blank"  className={` bg-orange-600  p-2 text-center md:p-4 lg:p-4 xl:p-4 rounded-4xl capitalize text-2xl ${theme?"text-white":"text-white"} `} to={videolinks[exercise]}>CLICK HERE TO WATCH TUTORIAL </Link>
         
        </div>
         </div>

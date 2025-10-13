@@ -21,6 +21,8 @@ export function Provides({children}){
     let apikey=`9ecd020f54msh89362ba68ed284bp194f2djsn27870b9b046f`;
     let [err,seterr]=useState();
     let[exercise,setexercise]=useState("");
+    let [category,setcategory]=useState("all");
+    let [eqip,setequip]=useState();
     
     let apiurl = `https://exercisedb.p.rapidapi.com/exercises`;
     // const imagemap=[
@@ -50,6 +52,20 @@ export function Provides({children}){
   "assisted lying leg raise with lateral throw down": assistedlyinglegraisewithlateralthrowdown,
   "assisted lying leg raise with throw down": assistedlyinglegraisewiththrowdown,
 };
+const names=[
+    {
+        name:"body weight",
+},
+      {
+         name:"cable",
+      },
+      {
+        name:"assisted",
+      },
+      {
+        name:"leverage machine"
+      },
+    ]
 const description={
      "3/4 sit-up":"A 3/4 sit-up is a core exercise where you lift your upper body to about three-quarters of the way to a full sitting position, engaging the abdominal muscles without fully sitting up. It reduces strain on the lower back compared to a full sit-up while still effectively strengthening the abs." ,
   "45° side bend": "The 45-degree side bend is an exercise that targets the oblique muscles along the sides of your abdomen. It involves bending your torso sideways to about a 45-degree angle and returning to the upright position, either with or without weights.",
@@ -89,6 +105,7 @@ const videolinks={
     useEffect(()=>{
     Api();
     
+    
     },[]);
     async function Api(){
         console.log("fitness api is called ");
@@ -105,7 +122,7 @@ const videolinks={
             
         })
         const result=await res.json();
-        
+       
         
         
         
@@ -128,7 +145,7 @@ const videolinks={
         
     }
     return (
-        <Helper.Provider value={{nav,setnav,setpop,pop,state,setstate,theme,settheme,data,setdata,loading,imagemap,err,setexercise,exercise,description,videolinks}}>
+        <Helper.Provider value={{nav,setnav,setpop,pop,state,setstate,theme,settheme,data,setdata,loading,imagemap,err,setexercise,exercise,description,videolinks,category,setcategory,names}}>
             {children}
         </Helper.Provider>
     )
